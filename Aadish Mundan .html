@@ -1,0 +1,581 @@
+<meta name='viewport' content='width=device-width, initial-scale=1'/><!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadish Mishra - Mundan Ceremony</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Montserrat:wght@300;400;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="entry-page">
+        <div id="snow-container"></div>
+        <div class="entry-content">
+            <p class="pre-title">INVITATION FOR MUNDAN SANSKAR</p>
+            <div class="hero-name-container">
+                <span class="hero-name first">Aadish</span>
+                <span class="hero-name last">Mishra</span>
+            </div>
+            <p class="entry-date">27th March 2026</p>
+            <div class="line-deco"></div>
+            <button class="tap-btn" onclick="startInvite()">OPEN INVITATION</button>
+        </div>
+    </div>
+
+    <div id="main-site" class="hidden">
+        <div class="music-controller" onclick="toggleMusic()">
+            <div class="music-icon">♪</div>
+            <span id="music-status">Bhakti Theme: OFF</span>
+            <audio id="bg-music" loop>
+                <source src="https://www.mfiles.co.uk/mp3-downloads/traditional-indian-music-shehnai.mp3" type="audio/mpeg">
+            </audio>
+        </div>
+
+        <div id="petal-container"></div>
+
+        <div class="invite-wrapper">
+            
+            <header class="theme-card header-box">
+                <div class="divine-symbol">ॐ</div>
+                <p class="shlok-text">
+                    वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ।<br>
+                    निर्विघ्नं कुरु मे देव सर्वकार्येषु सर्वदा॥
+                </p>
+                <div class="luxury-divider"><span></span></div>
+                <h2 class="display-title">Aadish Mishra</h2>
+                <p class="display-subtitle">मंगल मुंडन संस्कार समारोह</p>
+            </header>
+
+            <section class="theme-card timer-section">
+                <h3 class="gold-heading">The Countdown</h3>
+                <div class="timer-grid">
+                    <div class="timer-slot">
+                        <div class="slot-box"><span id="days">00</span></div>
+                        <p class="slot-label">DAYS</p>
+                    </div>
+                    <div class="timer-slot">
+                        <div class="slot-box"><span id="hours">00</span></div>
+                        <p class="slot-label">HOURS</p>
+                    </div>
+                    <div class="timer-slot">
+                        <div class="slot-box"><span id="mins">00</span></div>
+                        <p class="slot-label">MINS</p>
+                    </div>
+                    <div class="timer-slot">
+                        <div class="slot-box"><span id="secs">00</span></div>
+                        <p class="slot-label">SECS</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="theme-card details-box">
+                <h3 class="gold-heading">SANSKAR DETAILS</h3>
+                <div class="content-group">
+                    <p class="hindi-body">
+                        ईश्वर की असीम अनुकंपा से, हमारे लाडले <strong>आदिश</strong> के मुंडन संस्कार के पावन अवसर पर आप सपरिवार सादर आमंत्रित हैं।
+                    </p>
+                    <div class="meta-info">
+                        <div class="meta-item">
+                            <span class="label">DATE:</span>
+                            <span class="value">Friday, 27 March 2026</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="label">TIME:</span>
+                            <span class="value">09:00 AM Onwards</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="theme-card family-box">
+                <h3 class="gold-heading">With Best Compliments</h3>
+                <div class="family-stack">
+                    <div class="family-unit">
+                        <p class="rel-title">Grandparents</p>
+                        <p class="names-list">श्रीमती मंजु एवं श्री सुरेंद्र मिश्रा</p>
+                    </div>
+                    <div class="dot-divider"></div>
+                    <div class="family-unit">
+                        <p class="rel-title">Parents</p>
+                        <p class="names-list">श्रीमती सोनल एवं श्री अभिषेक मिश्रा</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="theme-card map-box">
+                <h3 class="gold-heading">Venue</h3>
+                <div class="address-card">
+                    <p class="venue-title">Mishra Niwas</p>
+                    <p class="venue-subtitle">GQ5H+J4J Deoria, Uttar Pradesh</p>
+                </div>
+                <div class="map-frame">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3575.5!2d83.7!3d26.5!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDMwJzAwLjAiTiA4M8KwNDInMDAuMCJF!5e0!3m2!1sen!2sin!4v1700000000000" 
+                        width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy">
+                    </iframe>
+                </div>
+                <a href="https://maps.app.goo.gl/9" target="_blank" class="luxury-btn">GET DIRECTIONS</a>
+            </section>
+
+            <section class="theme-card rsvp-box">
+                <h3 class="gold-heading">RSVP</h3>
+                <div class="rsvp-container">
+                    <div class="input-wrapper">
+                        <input type="text" id="guest-name" required>
+                        <label>Your Full Name</label>
+                        <span class="underline"></span>
+                    </div>
+                    
+                    <div class="option-grid">
+                        <label class="custom-choice">
+                            <input type="radio" name="attending" value="yes">
+                            <div class="choice-box">
+                                <span class="emoji">✨</span>
+                                <span class="choice-text">Wouldn't miss it!</span>
+                            </div>
+                        </label>
+                        <label class="custom-choice">
+                            <input type="radio" name="attending" value="no">
+                            <div class="choice-box">
+                                <span class="emoji">🏡</span>
+                                <span class="choice-text">Cheering from home</span>
+                            </div>
+                        </label>
+                    </div>
+                    
+                    <button class="submit-rsvp-btn" onclick="sendRSVP()">Confirm Response</button>
+                </div>
+            </section>
+
+            <footer class="final-footer">
+                <p>Waiting for your gracious presence</p>
+            </footer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<style>/* --- THEME SETUP --- */
+:root {
+    --bg-deep: #050a14;
+    --bg-royal: #0a192f;
+    --gold-foil: linear-gradient(135deg, #d4af37 0%, #f4d03f 50%, #b8860b 100%);
+    --gold-solid: #d4af37;
+    --gold-glow: rgba(212, 175, 55, 0.3);
+    --card-glass: rgba(17, 34, 64, 0.8);
+    --text-light: #e6f1ff;
+    --text-muted: #8892b0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+body {
+    background-color: var(--bg-deep);
+    color: var(--text-light);
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+/* --- ENTRY PAGE SNOW & HERO --- */
+#entry-page {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: radial-gradient(circle at center, var(--bg-royal) 0%, var(--bg-deep) 100%);
+    z-index: 1000;
+    display: flex; justify-content: center; align-items: center; text-align: center;
+    transition: transform 1s cubic-bezier(0.77, 0, 0.175, 1);
+}
+
+.hero-name-container {
+    margin: 30px 0;
+}
+
+.hero-name {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    font-weight: 900;
+    background: var(--gold-foil);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    line-height: 1.1;
+    filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5));
+}
+
+.hero-name.last {
+    font-weight: 300;
+    font-style: italic;
+    color: var(--text-light);
+    -webkit-text-fill-color: var(--text-light);
+    margin-left: 20px;
+}
+
+/* --- MAIN CONTENT WRAPPER --- */
+.invite-wrapper {
+    max-width: 450px;
+    margin: 0 auto;
+    padding: 80px 20px 40px;
+}
+
+.theme-card {
+    background: var(--card-glass);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    padding: 50px 25px;
+    margin-bottom: 50px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* --- TYPOGRAPHY UPGRADE --- */
+.gold-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: var(--gold-solid);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    position: relative;
+    display: inline-block;
+}
+
+.gold-heading::after {
+    content: '';
+    display: block;
+    width: 40%;
+    height: 1px;
+    background: var(--gold-solid);
+    margin: 10px auto 0;
+}
+
+.display-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.6rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hindi-body {
+    font-family: 'Tiro Devanagari Hindi', serif;
+    font-size: 1.1rem;
+    line-height: 1.9;
+    color: var(--text-light);
+}
+
+/* --- THE RETURNED TIMER BOXES --- */
+.timer-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.slot-box {
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--gold-solid);
+    border-radius: 8px;
+    padding: 15px 5px;
+    box-shadow: inset 0 0 10px var(--gold-glow);
+}
+
+.slot-box span {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--gold-solid);
+    display: block;
+}
+
+.slot-label {
+    font-size: 0.6rem;
+    letter-spacing: 1px;
+    margin-top: 8px;
+    color: var(--text-muted);
+}
+
+/* --- MODERN RSVP AREA --- */
+.rsvp-container {
+    text-align: left;
+}
+
+.input-wrapper {
+    position: relative;
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 10px 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--text-muted);
+    color: var(--text-light);
+    font-size: 1.1rem;
+    outline: none;
+}
+
+.input-wrapper label {
+    position: absolute;
+    top: 10px; left: 0;
+    color: var(--text-muted);
+    transition: 0.3s ease all;
+    pointer-events: none;
+}
+
+.input-wrapper input:focus ~ label,
+.input-wrapper input:valid ~ label {
+    top: -20px;
+    font-size: 0.8rem;
+    color: var(--gold-solid);
+}
+
+.input-wrapper .underline {
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0%;
+    height: 2px;
+    background: var(--gold-solid);
+    transition: 0.5s;
+}
+
+.input-wrapper input:focus ~ .underline { width: 100%; }
+
+.option-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.custom-choice { cursor: pointer; }
+.custom-choice input { display: none; }
+
+.choice-box {
+    background: rgba(255,255,255,0.03);
+    border: 1px solid rgba(255,255,255,0.1);
+    padding: 20px 10px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.choice-box .emoji { display: block; font-size: 1.5rem; margin-bottom: 10px; }
+.choice-box .choice-text { font-size: 0.75rem; font-weight: 600; color: var(--text-muted); }
+
+.custom-choice input:checked + .choice-box {
+    border-color: var(--gold-solid);
+    background: rgba(212, 175, 55, 0.1);
+}
+
+.custom-choice input:checked + .choice-box .choice-text { color: var(--gold-solid); }
+
+/* --- BUTTONS & DIVIDERS --- */
+.luxury-btn, .submit-rsvp-btn {
+    display: block;
+    width: 100%;
+    padding: 18px;
+    background: var(--gold-foil);
+    color: #000;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.luxury-btn { text-decoration: none; margin-top: 20px; font-size: 0.8rem; }
+
+.music-controller {
+    position: fixed;
+    top: 20px; right: 20px;
+    z-index: 100;
+    background: var(--card-glass);
+    border: 1px solid var(--gold-solid);
+    padding: 8px 15px;
+    border-radius: 30px;
+    display: flex; align-items: center; gap: 8px;
+    cursor: pointer;
+}
+
+.music-icon { color: var(--gold-solid); font-weight: bold; }
+#music-status { font-size: 0.7rem; font-weight: 600; color: var(--gold-solid); }
+
+.family-unit { margin: 15px 0; }
+.rel-title { color: var(--gold-solid); font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 8px; }
+.names-list { font-family: 'Playfair Display', serif; font-size: 1.3rem; font-weight: 600; }
+
+.map-frame { border: 1px solid var(--gold-solid); border-radius: 8px; overflow: hidden; margin: 20px 0; }
+</style><script>// --- CONFIGURATION ---
+const EVENT_DATE = new Date("March 27, 2026 09:00:00").getTime();
+
+document.addEventListener('DOMContentLoaded', () => {
+    // Generate snowflakes immediately for the Entry Page
+    createSnowflakes();
+});
+
+// --- STAGE 1: ENTRY PAGE SNOW ---
+function createSnowflakes() {
+    const container = document.getElementById('snow-container');
+    if (!container) return;
+
+    for (let i = 0; i < 40; i++) {
+        const flake = document.createElement('div');
+        flake.className = 'snowflake';
+        flake.innerHTML = '❄';
+        flake.style.cssText = `
+            position: absolute;
+            top: -10px;
+            left: ${Math.random() * 100}vw;
+            color: white;
+            opacity: ${Math.random() * 0.7 + 0.3};
+            font-size: ${Math.random() * 1 + 0.5}rem;
+            pointer-events: none;
+            z-index: 1001;
+        `;
+        
+        const duration = Math.random() * 5 + 5;
+        const delay = Math.random() * 5;
+        
+        flake.animate([
+            { transform: 'translateY(0vh) rotate(0deg)' },
+            { transform: `translateY(110vh) rotate(${Math.random() * 360}deg)` }
+        ], {
+            duration: duration * 1000,
+            iterations: Infinity,
+            delay: delay * 1000,
+            easing: 'linear'
+        });
+
+        container.appendChild(flake);
+    }
+}
+
+// --- TRANSITION LOGIC ---
+function startInvite() {
+    const entryPage = document.getElementById("entry-page");
+    const mainSite = document.getElementById("main-site");
+    const music = document.getElementById("bg-music");
+
+    // Slide up animation
+    entryPage.style.transform = "translateY(-100%)";
+    
+    setTimeout(() => {
+        entryPage.style.display = "none";
+        mainSite.classList.remove("hidden");
+        
+        // Start Countdown and Petals
+        startCountdown();
+        setInterval(createMarigoldPetal, 600);
+    }, 1000);
+
+    // Play Bhakti Theme
+    music.play().catch(() => console.log("Interaction required for audio"));
+    document.getElementById("music-status").innerText = "Bhakti Theme: ON";
+}
+
+// --- STAGE 2: MARIGOLD (GENDA PHOOL) PETALS ---
+function createMarigoldPetal() {
+    const container = document.getElementById('petal-container');
+    const petal = document.createElement('div');
+    
+    // Vibrant Orange and Yellow palette
+    const colors = ['#FF8C00', '#FFA500', '#FFD700', '#FFB90F'];
+    const color = colors[Math.floor(Math.random() * colors.length)];
+    
+    const size = Math.random() * 12 + 8;
+    
+    petal.style.cssText = `
+        position: fixed;
+        top: -20px;
+        left: ${Math.random() * 100}vw;
+        width: ${size}px;
+        height: ${size}px;
+        background: ${color};
+        border-radius: 50% 0 50% 50%;
+        z-index: 99;
+        filter: drop-shadow(0 2px 4px rgba(0,0,0,0.2));
+        pointer-events: none;
+    `;
+
+    const duration = Math.random() * 3 + 4;
+    
+    petal.animate([
+        { transform: 'translateY(0) rotate(0deg) translateX(0)', opacity: 1 },
+        { transform: `translateY(110vh) rotate(720deg) translateX(${Math.random() * 80 - 40}px)`, opacity: 0 }
+    ], {
+        duration: duration * 1000,
+        easing: 'linear'
+    });
+
+    container.appendChild(petal);
+    setTimeout(() => petal.remove(), duration * 1000);
+}
+
+// --- TIMER LOGIC ---
+function startCountdown() {
+    const timerFunc = () => {
+        const now = new Date().getTime();
+        const diff = EVENT_DATE - now;
+
+        if (diff <= 0) {
+            document.querySelector('.timer-grid').innerHTML = "<p style='grid-column: span 4; color: #d4af37;'>The Ceremony is Underway</p>";
+            return;
+        }
+
+        const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+        const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+        const s = Math.floor((diff % (1000 * 60)) / 1000);
+
+        document.getElementById("days").innerText = d.toString().padStart(2, '0');
+        document.getElementById("hours").innerText = h.toString().padStart(2, '0');
+        document.getElementById("mins").innerText = m.toString().padStart(2, '0');
+        document.getElementById("secs").innerText = s.toString().padStart(2, '0');
+    };
+    
+    timerFunc();
+    setInterval(timerFunc, 1000);
+}
+
+// --- MUSIC TOGGLE ---
+function toggleMusic() {
+    const music = document.getElementById("bg-music");
+    const status = document.getElementById("music-status");
+    
+    if (music.paused) {
+        music.play();
+        status.innerText = "Bhakti Theme: ON";
+    } else {
+        music.pause();
+        status.innerText = "Bhakti Theme: OFF";
+    }
+}
+
+// --- RSVP INTERACTION ---
+function sendRSVP() {
+    const name = document.getElementById('guest-name').value;
+    const attendance = document.querySelector('input[name="attending"]:checked');
+    const btn = document.querySelector('.submit-rsvp-btn');
+
+    if (!name || !attendance) {
+        alert("Please provide your name and selection.");
+        return;
+    }
+
+    btn.innerText = "Response Sent! ✨";
+    btn.style.background = "#006400"; // Dark green success
+    btn.style.color = "white";
+    btn.disabled = true;
+
+    console.log(`RSVP Received: ${name} is ${attendance.value}`);
+}
+</script>
